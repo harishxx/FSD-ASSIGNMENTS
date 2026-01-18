@@ -1,0 +1,6 @@
+http://localhost:8080/welcome
+http://localhost:8080/add?a=10&b=20
+http://localhost:8080/evenodd/7
+http://localhost:8080/age/25
+http://localhost:8080/grade/85
+http://localhost:8080/factorial/5
